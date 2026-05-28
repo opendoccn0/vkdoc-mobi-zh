@@ -70,145 +70,145 @@ ISBN: 9780596809775
 
 **Table of Contents**
 
-[The Missing Credits . . . . . . . . . . . . . . . . . . . . . . . . . . . . xi](#index_split_000.html#p13)
+[The Missing Credits . . . xi](#index_split_000.html#p13)
 
-[Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1](#index_split_000.html#p19)
+[Introduction . . . 1](#index_split_000.html#p19)
 
 [***Part One: Getting Started with Cocoa Touch***](#index_split_000.html#p25)
 
-Chapter 1: [Building Your First iPhone App . . . . . . . . . . . . . . 9](#index_split_000.html#p27)
+Chapter 1: [Building Your First iPhone App . . . . 9](#index_split_000.html#p27)
 
-[Getting the Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9](#index_split_000.html#p27)
+[Getting the Tools . . . . 9](#index_split_000.html#p27)
 
-[Installing Xcode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10](#index_split_000.html#p28)
+[Installing Xcode . . . 10](#index_split_000.html#p28)
 
-[Getting the iPhone SDK . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12](#index_split_000.html#p30)
+[Getting the iPhone SDK . . . 12](#index_split_000.html#p30)
 
-[What Lies Ahead for the SDK? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15](#index_split_000.html#p33)
+[What Lies Ahead for the SDK? 15](#index_split_000.html#p33)
 
-[Exploring Your New Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17](#index_split_000.html#p35)
+[Exploring Your New Tools 17](#index_split_000.html#p35)
 
-[Every Flashlight Needs a Parts List . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18](#index_split_000.html#p36)
+[Every Flashlight Needs a Parts List . . . 18](#index_split_000.html#p36)
 
-[Some Assembly Required . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22](#index_split_000.html#p40)
+[Some Assembly Required . . 22](#index_split_000.html#p40)
 
-[Taking It for a Run on Your Mac . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23](#index_split_000.html#p41)
+[Taking It for a Run on Your Mac . . . . 23](#index_split_000.html#p41)
 
-[Revision Decision . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25](#index_split_000.html#p43)
+[Revision Decision . . 25](#index_split_000.html#p43)
 
-[Chapter 2: The Power of Brackets . . . . . . . . . . . . . . . . . . 29](#index_split_000.html#p47)
+[Chapter 2: The Power of Brackets . . . 29](#index_split_000.html#p47)
 
-[Objective-C: The Nuts and Bolts for Your iPhone App . . . . . . . . . . . . . . . . . . . . 30](#index_split_000.html#p48)
+[Objective-C: The Nuts and Bolts for Your iPhone App 30](#index_split_000.html#p48)
 
-[The Land of Square Brackets . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30](#index_split_000.html#p48)
+[The Land of Square Brackets . 30](#index_split_000.html#p48)
 
-[The Object of It All . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31](#index_split_000.html#p49)
+[The Object of It All . . . 31](#index_split_000.html#p49)
 
-[Telling Your Objects to Do Things . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32](#index_split_000.html#p50)
+[Telling Your Objects to Do Things . . . 32](#index_split_000.html#p50)
 
-[Masses of Classes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33](#index_split_000.html#p51)
+[Masses of Classes . . . . 33](#index_split_000.html#p51)
 
-[Classes in Detail . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34](#index_split_000.html#p52)
+[Classes in Detail . . 34](#index_split_000.html#p52)
 
-[The Methods Behind the Madness . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37](#index_split_001.html#p55)
+[The Methods Behind the Madness 37](#index_split_001.html#p55)
 
-[Categorically Speaking . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38](#index_split_001.html#p56)
+[Categorically Speaking . . . . 38](#index_split_001.html#p56)
 
-[Implementation: The Brains Behind the Beauty . . . . . . . . . . . . . . . . . . . . . 39](#index_split_001.html#p57)
+[Implementation: The Brains Behind the Beauty . 39](#index_split_001.html#p57)
 
-[Creating New Classes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41](#index_split_001.html#p59)
+[Creating New Classes . . 41](#index_split_001.html#p59)
 
 **v**
 
 [www.it-ebooks.info](http://www.it-ebooks.info/)
 
-[Managing Memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43](#index_split_001.html#p61)
+[Managing Memory . . . 43](#index_split_001.html#p61)
 
-[Take a *nil* Pill . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 45](#index_split_001.html#p63)
+[Take a *nil* Pill . . . . 45](#index_split_001.html#p63)
 
-[Autorelease with Ease . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46](#index_split_001.html#p64)
+[Autorelease with Ease . . . . 46](#index_split_001.html#p64)
 
-[Properties and Dots . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48](#index_split_001.html#p66)
+[Properties and Dots 48](#index_split_001.html#p66)
 
-[Methods of Class . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49](#index_split_001.html#p67)
+[Methods of Class . . . . 49](#index_split_001.html#p67)
 
-[Initializing Objects . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50](#index_split_001.html#p68)
+[Initializing Objects . . . . 50](#index_split_001.html#p68)
 
-[Deallocation Location . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51](#index_split_001.html#p69)
+[Deallocation Location . . . . 51](#index_split_001.html#p69)
 
-[Loops: For Better or For Worse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52](#index_split_001.html#p70)
+[Loops: For Better or For Worse . 52](#index_split_001.html#p70)
 
-[Your Exceptional Code . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53](#index_split_001.html#p71)
+[Your Exceptional Code . 53](#index_split_001.html#p71)
 
-[Learn by Crashing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54](#index_split_001.html#p72)
+[Learn by Crashing . 54](#index_split_001.html#p72)
 
-[Selector Projector . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57](#index_split_001.html#p75)
+[Selector Projector . . . . 57](#index_split_001.html#p75)
 
-[Show Your *id* . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 58](#index_split_001.html#p76)
+[Show Your *id* . 58](#index_split_001.html#p76)
 
-[Where to Go from Here . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 61](#index_split_001.html#p79)
+[Where to Go from Here . 61](#index_split_001.html#p79)
 
-[Developer Documentation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 61](#index_split_001.html#p79)
+[Developer Documentation . . 61](#index_split_001.html#p79)
 
-[Learn to Be Lazy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 64](#index_split_001.html#p82)
+[Learn to Be Lazy . . 64](#index_split_001.html#p82)
 
-Chapter 3: [Cocoa Touch: Putting Objective-C to Work . . . . . . 65](#index_split_001.html#p83)
+Chapter 3: [Cocoa Touch: Putting Objective-C to Work . 65](#index_split_001.html#p83)
 
-[Get in Cocoa Touch . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 65](#index_split_001.html#p83)
+[Get in Cocoa Touch . . . 65](#index_split_001.html#p83)
 
-[The Big Three: Models, Views, Controllers . . . . . . . . . . . . . . . . . . . . . . . . . . 66](#index_split_001.html#p84)
+[The Big Three: Models, Views, Controllers . 66](#index_split_001.html#p84)
 
-[Views . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 67](#index_split_001.html#p85)
+[Views . . . 67](#index_split_001.html#p85)
 
-[Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 67](#index_split_001.html#p85)
+[Models . . 67](#index_split_001.html#p85)
 
-[Controllers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 68](#index_split_001.html#p86)
+[Controllers 68](#index_split_001.html#p86)
 
-[Value Objects . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 69](#index_split_001.html#p87)
+[Value Objects . 69](#index_split_001.html#p87)
 
-[Let’s Get Primitive . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 69](#index_split_001.html#p87)
+[Let’s Get Primitive . 69](#index_split_001.html#p87)
 
-[Objectified . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 70](#index_split_001.html#p88)
+[Objectified 70](#index_split_001.html#p88)
 
-[Collections . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 73](#index_split_001.html#p91)
+[Collections . . . 73](#index_split_001.html#p91)
 
-[Copying in Depth . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74](#index_split_001.html#p92)
+[Copying in Depth . . 74](#index_split_001.html#p92)
 
-[Property Lists . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 75](#index_split_001.html#p93)
+[Property Lists . . . . 75](#index_split_001.html#p93)
 
-[Mutable Versus Immutable . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 75](#index_split_001.html#p93)
+[Mutable Versus Immutable . . . . 75](#index_split_001.html#p93)
 
-[Make It Mutable . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 76](#index_split_002.html#p94)
+[Make It Mutable . . 76](#index_split_002.html#p94)
 
-[Protect Your Data . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 77](#index_split_002.html#p95)
+[Protect Your Data . . 77](#index_split_002.html#p95)
 
-[Delegation and Data Sources . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 78](#index_split_002.html#p96)
+[Delegation and Data Sources . . . 78](#index_split_002.html#p96)
 
-[Targets and Actions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80](#index_split_002.html#p98)
+[Targets and Actions . . . 80](#index_split_002.html#p98)
 
-[User Interface: The Hard Way . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 81](#index_split_002.html#p99)
+[User Interface: The Hard Way 81](#index_split_002.html#p99)
 
-[User Interface: The Easy Way . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 86](#index_split_002.html#p104)
+[User Interface: The Easy Way 86](#index_split_002.html#p104)
 
-[Notifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 97](#index_split_002.html#p115)
+[Notifications . . 97](#index_split_002.html#p115)
 
-[Singletons . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100](#index_split_002.html#p118)
+[Singletons . . 100](#index_split_002.html#p118)
 
-[Singletons as Globals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100](#index_split_002.html#p118)
+[Singletons as Globals . . . 100](#index_split_002.html#p118)
 
-[Where to Go from Here . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 101](#index_split_002.html#p119)
+[Where to Go from Here 101](#index_split_002.html#p119)
 
-[The Language of Design . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 102](#index_split_002.html#p120)
+[The Language of Design . . 102](#index_split_002.html#p120)
 
-Chapter 4: [Design Tools: Building a Better Flashlight . . . . . . . 103](#index_split_002.html#p121)
+Chapter 4: [Design Tools: Building a Better Flashlight . . 103](#index_split_002.html#p121)
 
-[Plan Before You Code . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 103](#index_split_002.html#p121)
+[Plan Before You Code . 103](#index_split_002.html#p121)
 
-[Why Call in a Designer? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 103](#index_split_002.html#p121)
+[Why Call in a Designer? . . 103](#index_split_002.html#p121)
 
-[Design Goals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 104](#index_split_002.html#p122)
+[Design Goals . . . 104](#index_split_002.html#p122)
 
-[What’s Unique about iPhone Design? . . . . . . . . . . . . . . . . . . . . . . . . . 105](#index_split_002.html#p123)
+[What’s Unique about iPhone Design? 105](#index_split_002.html#p123)
 
 **vi**
 
@@ -216,89 +216,89 @@ table of contents
 
 [www.it-ebooks.info](http://www.it-ebooks.info/)
 
-[The Design Process . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 107](#index_split_002.html#p125)
+[The Design Process 107](#index_split_002.html#p125)
 
-[Living in Harmony with Your Designer . . . . . . . . . . . . . . . . . . . . . . . . . 111](#index_split_002.html#p129)
+[Living in Harmony with Your Designer 111](#index_split_002.html#p129)
 
-[Feedback: Don’t Take Your Own Word for It . . . . . . . . . . . . . . . . . . . . . . . . 113](#index_split_002.html#p131)
+[Feedback: Don’t Take Your Own Word for It . . . . 113](#index_split_002.html#p131)
 
-[The Providers of Feedback . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 113](#index_split_002.html#p131)
+[The Providers of Feedback . 113](#index_split_002.html#p131)
 
-[Flashlight 2.0 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 115](#index_split_002.html#p133)
+[Flashlight 2.0 . . . 115](#index_split_002.html#p133)
 
-[Bigger, Stronger, Faster . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 115](#index_split_002.html#p133)
+[Bigger, Stronger, Faster 115](#index_split_002.html#p133)
 
-[The Light Side . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 116](#index_split_002.html#p134)
+[The Light Side . . . 116](#index_split_002.html#p134)
 
-[The Flip Side . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 117](#index_split_002.html#p135)
+[The Flip Side . . . 117](#index_split_002.html#p135)
 
-[The Drawing Board . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 118](#index_split_002.html#p136)
+[The Drawing Board 118](#index_split_002.html#p136)
 
-[Technical Design: Between Pictures and Code . . . . . . . . . . . . . . . . . . . . . . . 118](#index_split_002.html#p136)
+[Technical Design: Between Pictures and Code . . . 118](#index_split_002.html#p136)
 
-[Start Naming . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 119](#index_split_002.html#p137)
+[Start Naming . . . 119](#index_split_002.html#p137)
 
-[Where to Go from Here . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 121](#index_split_003.html#p139)
+[Where to Go from Here 121](#index_split_003.html#p139)
 
-[Ready to Code! . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 121](#index_split_003.html#p139)
+[Ready to Code! . . 121](#index_split_003.html#p139)
 
 [***Part Two: Development in Depth***](#index_split_003.html#p141)
 
-Chapter 5: [Getting Serious about Development . . . . . . . . . . 125](#index_split_003.html#p143)
+Chapter 5: [Getting Serious about Development 125](#index_split_003.html#p143)
 
-[Beyond the Template . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 125](#index_split_003.html#p143)
+[Beyond the Template . 125](#index_split_003.html#p143)
 
-[Pick Your SDK . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 126](#index_split_003.html#p144)
+[Pick Your SDK . . . 126](#index_split_003.html#p144)
 
-[Change Project Settings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 126](#index_split_003.html#p144)
+[Change Project Settings . . 126](#index_split_003.html#p144)
 
-[Change Target Settings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 127](#index_split_003.html#p145)
+[Change Target Settings . . . 127](#index_split_003.html#p145)
 
-[Build Settings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 132](#index_split_003.html#p150)
+[Build Settings . . . 132](#index_split_003.html#p150)
 
-[Duplicity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 134](#index_split_003.html#p152)
+[Duplicity 134](#index_split_003.html#p152)
 
-[Make It Official . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 135](#index_split_003.html#p153)
+[Make It Official . . . . 135](#index_split_003.html#p153)
 
-[Join the iPhone Developer Program . . . . . . . . . . . . . . . . . . . . . . . . . . 135](#index_split_003.html#p153)
+[Join the iPhone Developer Program . 135](#index_split_003.html#p153)
 
-[Open the Door . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 136](#index_split_003.html#p154)
+[Open the Door . . 136](#index_split_003.html#p154)
 
-[When It Fails . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 151](#index_split_003.html#p169)
+[When It Fails . . . 151](#index_split_003.html#p169)
 
-[You’re Now Mobile . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 154](#index_split_003.html#p172)
+[You’re Now Mobile 154](#index_split_003.html#p172)
 
-[Ready to Roll . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 154](#index_split_003.html#p172)
+[Ready to Roll . . . 154](#index_split_003.html#p172)
 
-[Chapter 6: A Flashlight for Pros . . . . . . . . . . . . . . . . . . . . 155](#index_split_003.html#p173)
+[Chapter 6: A Flashlight for Pros 155](#index_split_003.html#p173)
 
-[A Guided Tour . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 155](#index_split_003.html#p173)
+[A Guided Tour 155](#index_split_003.html#p173)
 
-[Where to Start? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 156](#index_split_003.html#p174)
+[Where to Start? . . 156](#index_split_003.html#p174)
 
-[Open the Guide Book . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 156](#index_split_003.html#p174)
+[Open the Guide Book . 156](#index_split_003.html#p174)
 
-[Flashlight_ProAppDelegate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 157](#index_split_003.html#p175)
+[Flashlight_ProAppDelegate 157](#index_split_003.html#p175)
 
-[NIB Files: Something to Look At . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 158](#index_split_003.html#p176)
+[NIB Files: Something to Look At 158](#index_split_003.html#p176)
 
-[MainWindow.xib . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 159](#index_split_003.html#p177)
+[MainWindow.xib . 159](#index_split_003.html#p177)
 
-[MainView.xib . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 160](#index_split_003.html#p178)
+[MainView.xib . . . 160](#index_split_003.html#p178)
 
-[View Sizing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 162](#index_split_003.html#p180)
+[View Sizing . . . . 162](#index_split_003.html#p180)
 
-[Autoresizing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 163](#index_split_003.html#p181)
+[Autoresizing . . . 163](#index_split_003.html#p181)
 
-[SettingsView.xib . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 165](#index_split_003.html#p183)
+[SettingsView.xib . . 165](#index_split_003.html#p183)
 
-[AboutView.xib . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 168](#index_split_003.html#p186)
+[AboutView.xib . . 168](#index_split_003.html#p186)
 
-[Refine the Look . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 169](#index_split_004.html#p187)
+[Refine the Look . . . . 169](#index_split_004.html#p187)
 
-[LightView . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 169](#index_split_004.html#p187)
+[LightView 169](#index_split_004.html#p187)
 
-[IFInfoView . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 174](#index_split_004.html#p192)
+[IFInfoView . . . . 174](#index_split_004.html#p192)
 
 table of contents
 
@@ -306,83 +306,83 @@ table of contents
 
 [www.it-ebooks.info](http://www.it-ebooks.info/)
 
-[Making Cocoa Touch Your Own . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 183](#index_split_004.html#p201)
+[Making Cocoa Touch Your Own 183](#index_split_004.html#p201)
 
-[UIColor+Brightness . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 183](#index_split_004.html#p201)
+[UIColor+Brightness 183](#index_split_004.html#p201)
 
-[UIView+Brightness . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 184](#index_split_004.html#p202)
+[UIView+Brightness 184](#index_split_004.html#p202)
 
-[UIView+Concealed . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 184](#index_split_004.html#p202)
+[UIView+Concealed 184](#index_split_004.html#p202)
 
-[Fashion Your Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 190](#index_split_004.html#p208)
+[Fashion Your Models . 190](#index_split_004.html#p208)
 
-[SOSModel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 190](#index_split_004.html#p208)
+[SOSModel . . . . 190](#index_split_004.html#p208)
 
-[FlashlightModel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 192](#index_split_004.html#p210)
+[FlashlightModel . . 192](#index_split_004.html#p210)
 
-[Pull Yourself Together . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 194](#index_split_004.html#p212)
+[Pull Yourself Together . 194](#index_split_004.html#p212)
 
-[MainViewController . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 194](#index_split_004.html#p212)
+[MainViewController . . . . 194](#index_split_004.html#p212)
 
-[SettingsViewController . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 201](#index_split_004.html#p219)
+[SettingsViewController . . . 201](#index_split_004.html#p219)
 
-[AboutViewController . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 204](#index_split_004.html#p222)
+[AboutViewController . . . . 204](#index_split_004.html#p222)
 
-[Localized Languages: *Capisce*? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206](#index_split_004.html#p224)
+[Localized Languages: *Capisce*? . 206](#index_split_004.html#p224)
 
-[Localizable.strings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206](#index_split_004.html#p224)
+[Localizable.strings 206](#index_split_004.html#p224)
 
-[AboutView.xib . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 209](#index_split_005.html#p227)
+[AboutView.xib . . 209](#index_split_005.html#p227)
 
-[Wrapping It Up . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 209](#index_split_005.html#p227)
+[Wrapping It Up . . 209](#index_split_005.html#p227)
 
 [***Part Three: The Business End***](#index_split_005.html#p229)
 
-[Chapter 7: Finishing Touches . . . . . . . . . . . . . . . . . . . . . . 213](#index_split_005.html#p231)
+[Chapter 7: Finishing Touches . . 213](#index_split_005.html#p231)
 
-[Beta Testing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 213](#index_split_005.html#p231)
+[Beta Testing . 213](#index_split_005.html#p231)
 
-[Your App Works for You…But . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 213](#index_split_005.html#p231)
+[Your App Works for You…But . . . . 213](#index_split_005.html#p231)
 
-[Ad Hoc & Roll . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 215](#index_split_005.html#p233)
+[Ad Hoc & Roll . . . 215](#index_split_005.html#p233)
 
-[Clean Up Your Act . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 227](#index_split_005.html#p245)
+[Clean Up Your Act . . . 227](#index_split_005.html#p245)
 
-[Beautification Committee . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 227](#index_split_005.html#p245)
+[Beautification Committee . 227](#index_split_005.html#p245)
 
-[Speaking in Tongues . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 228](#index_split_005.html#p246)
+[Speaking in Tongues . . . . 228](#index_split_005.html#p246)
 
-[Web Development . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 229](#index_split_005.html#p247)
+[Web Development . . 229](#index_split_005.html#p247)
 
-[The Site . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 229](#index_split_005.html#p247)
+[The Site . 229](#index_split_005.html#p247)
 
-[App Store, Here You Come . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 232](#index_split_005.html#p250)
+[App Store, Here You Come . . . 232](#index_split_005.html#p250)
 
-[Chapter 8: For Sale . . . . . . . . . . . . . . . . . . . . . . . . . . . . 233](#index_split_005.html#p251)
+[Chapter 8: For Sale . . . 233](#index_split_005.html#p251)
 
-[Sign on the Dotted Line . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 233](#index_split_005.html#p251)
+[Sign on the Dotted Line 233](#index_split_005.html#p251)
 
-[Welcome . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 233](#index_split_005.html#p251)
+[Welcome 233](#index_split_005.html#p251)
 
-[First Order of Business . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 234](#index_split_005.html#p252)
+[First Order of Business . . . 234](#index_split_005.html#p252)
 
-[Stake Your Claim . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 238](#index_split_005.html#p256)
+[Stake Your Claim . . . 238](#index_split_005.html#p256)
 
-[Export Compliance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 238](#index_split_005.html#p256)
+[Export Compliance 238](#index_split_005.html#p256)
 
-[Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 239](#index_split_005.html#p257)
+[Overview 239](#index_split_005.html#p257)
 
-[Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 244](#index_split_005.html#p262)
+[Ratings . 244](#index_split_005.html#p262)
 
-[Upload—Show It Off . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 245](#index_split_005.html#p263)
+[Upload—Show It Off . . . . 245](#index_split_005.html#p263)
 
-[Pricing—Pick Your Price . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 248](#index_split_005.html#p266)
+[Pricing—Pick Your Price . . . 248](#index_split_005.html#p266)
 
-[Localization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 249](#index_split_005.html#p267)
+[Localization . . . . 249](#index_split_005.html#p267)
 
-[Review . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 250](#index_split_005.html#p268)
+[Review . 250](#index_split_005.html#p268)
 
-[Tweak It . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 250](#index_split_005.html#p268)
+[Tweak It . 250](#index_split_005.html#p268)
 
 **viii**
 
@@ -390,89 +390,89 @@ table of contents
 
 [www.it-ebooks.info](http://www.it-ebooks.info/)
 
-[The Market . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 252](#index_split_005.html#p270)
+[The Market . 252](#index_split_005.html#p270)
 
-[Metrics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 252](#index_split_005.html#p270)
+[Metrics . 252](#index_split_005.html#p270)
 
-[Competition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 255](#index_split_005.html#p273)
+[Competition . . . 255](#index_split_005.html#p273)
 
-[Two Developers, One Store . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 256](#index_split_005.html#p274)
+[Two Developers, One Store 256](#index_split_005.html#p274)
 
-[Pricing Strategies . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 258](#index_split_006.html#p276)
+[Pricing Strategies . 258](#index_split_006.html#p276)
 
-[Try Before You Buy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 259](#index_split_006.html#p277)
+[Try Before You Buy 259](#index_split_006.html#p277)
 
-[Upload . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261](#index_split_006.html#p279)
+[Upload . . . . 261](#index_split_006.html#p279)
 
-[The Final Profile . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261](#index_split_006.html#p279)
+[The Final Profile . 261](#index_split_006.html#p279)
 
-[The Final Target . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 262](#index_split_006.html#p280)
+[The Final Target . . 262](#index_split_006.html#p280)
 
-[The Final Build . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 262](#index_split_006.html#p280)
+[The Final Build . . 262](#index_split_006.html#p280)
 
-[The Final Upload . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 263](#index_split_006.html#p281)
+[The Final Upload . 263](#index_split_006.html#p281)
 
-[The Final Test . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 264](#index_split_006.html#p282)
+[The Final Test . . . 264](#index_split_006.html#p282)
 
-[The First Promotion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 265](#index_split_006.html#p283)
+[The First Promotion . . . . 265](#index_split_006.html#p283)
 
-[App Review . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 265](#index_split_006.html#p283)
+[App Review . 265](#index_split_006.html#p283)
 
-[Make Sure You Haven’t Broken Any Rules . . . . . . . . . . . . . . . . . . . . . . . 266](#index_split_006.html#p284)
+[Make Sure You Haven’t Broken Any Rules . . . 266](#index_split_006.html#p284)
 
-[Coping with Rejection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 267](#index_split_006.html#p285)
+[Coping with Rejection . . . 267](#index_split_006.html#p285)
 
-[Ready for Sale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 268](#index_split_006.html#p286)
+[Ready for Sale 268](#index_split_006.html#p286)
 
-[Launch Day . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 269](#index_split_006.html#p287)
+[Launch Day . . . . 269](#index_split_006.html#p287)
 
-[Chapter 9: You’ve Got Customers! . . . . . . . . . . . . . . . . . . 271](#index_split_006.html#p289)
+[Chapter 9: You’ve Got Customers! . . . 271](#index_split_006.html#p289)
 
-[Tracking Sales . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 271](#index_split_006.html#p289)
+[Tracking Sales 271](#index_split_006.html#p289)
 
-[Daily Reports . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 272](#index_split_006.html#p290)
+[Daily Reports . . . 272](#index_split_006.html#p290)
 
-[Monthly Financial Reports . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275](#index_split_006.html#p293)
+[Monthly Financial Reports . 275](#index_split_006.html#p293)
 
-[Getting Paid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 276](#index_split_006.html#p294)
+[Getting Paid . . . . 276](#index_split_006.html#p294)
 
-[Advertising and Promotion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 276](#index_split_006.html#p294)
+[Advertising and Promotion . . . 276](#index_split_006.html#p294)
 
-[Press Release . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 277](#index_split_006.html#p295)
+[Press Release . . . 277](#index_split_006.html#p295)
 
-[Find a Mouth . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 277](#index_split_006.html#p295)
+[Find a Mouth . . . 277](#index_split_006.html#p295)
 
-[Social Networking: Word-of-Mouth on Steroids . . . . . . . . . . . . . . . . . . . . 278](#index_split_006.html#p296)
+[Social Networking: Word-of-Mouth on Steroids 278](#index_split_006.html#p296)
 
-[The Big Bang . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 281](#index_split_006.html#p299)
+[The Big Bang . . . 281](#index_split_006.html#p299)
 
-[Online Advertising . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283](#index_split_006.html#p301)
+[Online Advertising 283](#index_split_006.html#p301)
 
-[Promotion Codes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 287](#index_split_006.html#p305)
+[Promotion Codes . 287](#index_split_006.html#p305)
 
-[Sale Prices . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 289](#index_split_006.html#p307)
+[Sale Prices . . . . 289](#index_split_006.html#p307)
 
-[Plotting It Out . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 290](#index_split_006.html#p308)
+[Plotting It Out . . . 290](#index_split_006.html#p308)
 
-[Monitor Coverage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 291](#index_split_006.html#p309)
+[Monitor Coverage 291](#index_split_006.html#p309)
 
-[Customer Support . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 298](#index_split_006.html#p316)
+[Customer Support . . . 298](#index_split_006.html#p316)
 
-[Everything Is Perfekt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 298](#index_split_006.html#p316)
+[Everything Is Perfekt . . . . 298](#index_split_006.html#p316)
 
-[Crash Course . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 298](#index_split_006.html#p316)
+[Crash Course . . . 298](#index_split_006.html#p316)
 
-[Dealing with Support Email . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 299](#index_split_006.html#p317)
+[Dealing with Support Email 299](#index_split_006.html#p317)
 
-[Product Updates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 300](#index_split_006.html#p318)
+[Product Updates . . . 300](#index_split_006.html#p318)
 
-[New Info . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 300](#index_split_006.html#p318)
+[New Info 300](#index_split_006.html#p318)
 
-[Welcome Back, iTunes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 301](#index_split_006.html#p319)
+[Welcome Back, iTunes . . . 301](#index_split_006.html#p319)
 
-[Upgrades (or Lack Thereof) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 302](#index_split_006.html#p320)
+[Upgrades (or Lack Thereof) 302](#index_split_006.html#p320)
 
-[Congratulations! . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 303](#index_split_006.html#p321)
+[Congratulations! . 303](#index_split_006.html#p321)
 
 table of contents
 
@@ -482,9 +482,9 @@ table of contents
 
 [***Part Four: Appendix***](#index_split_006.html#p323)
 
-[Appendix A: Where to Go from Here . . . . . . . . . . . . . . . . . 307](#index_split_006.html#p325)
+[Appendix A: Where to Go from Here . . 307](#index_split_006.html#p325)
 
-[Index . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 315](#index_split_006.html#p333)
+[Index . 315](#index_split_006.html#p333)
 
 **x**
 
