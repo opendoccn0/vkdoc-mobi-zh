@@ -1,0 +1,101 @@
+# I, J, K
+
+- `iCloud` 配置文件
+- Apple 网站
+- `Capabilities` 标签
+- `key-value storage`
+- `Xcode` 编辑器
+- `iCloud support`
+- `AppDelegate.swift`
+- `chooseColor()` 方法
+- `embedded provisioning profile`
+- `iCloud` 启用配置文件
+- `iCloudKeysChanged()`
+- `longLongForKey()` 方法
+- `MasterViewController.swift`
+- `NSFileManager`
+- `NSMetaDataQuery` 类
+- `NSUbiquitousKeyValueStore`
+- `reloadFiles()` 方法
+- `team selector`
+- `urlForFilename` 方法
+- `Image picker` 控制器
+- `imagePickerControllerDidCancel()` 方法
+- `Implicit animation`
+- `Indent level`
+- `indexOf()` 方法
+- `initPhysicsBody()` 方法
+- `init(size:levelNumber:)` 方法
+- `insert(_:atIndex:)` 方法
+- `insert()` 方法
+- `insertNewObject()` 方法
+- `insertNewObject(forEntityName: into:)`
+- `Integrated development environment (IDE)`
+- `Interface Builder (IB)`
+- 向视图添加标签
+- `Attributes Inspector`
+- `connections inspector`
+- `creation`
+- `custom class` 描述
+- `file formats`
+- `GUI`
+- `Label` 控件
+- `label` 外观
+- `library`
+- `Main.storyboard` 文件
+- `storyboard`
+- `utilities area`
+- `Int` 类型
+- `iOS device`
+- `iOS localization`
+- 添加本地化
+- `app display name`
+- `Attributes Inspector`
+- `French` 语言
+- `language settings`
+- `LocalizeMe` 项目
+- `Base.lproj` 和 `fr.lproj` 文件夹
+- `file selection`
+- `info settings`
+- `Main.storyboard` 文件
+- `Storyboard`
+- `assistant editor`
+- `custom scheme`
+- `language and region settings`
+- `strings files`
+- `English` 本地化
+- `French` 翻译
+- `literals` 和 `constants`
+- `NSLocalizedString()`
+- `Swiss French`
+- `viewDidLoad()` 方法
+- `iPad simulator`
+- `iPad`, 分割视图
+- `iPhone` 和 `iPod touch`
+- `iPhone` 横向配置
+- `iPhone OS (iOS)`
+- `Apple Developer Program`
+- `Enterprise program`
+- `hardware-dependent features`
+- `membership restrictions`
+- `Standard program`
+- `wireless infrastructures`
+- `Xcode 4`
+- `Cocoa Touch` 编码, Apple 移动设备
+- 计算平台描述
+- `device screen sizes`
+- 下载
+- `features`
+- `IDE`, `APIs`, 和 `language`
+- `limited device resources`
+- `programming knowledge`
+- 快速 `respond`
+- `SDK` 和 `Xcode`
+- `security` 设置
+- `single window`
+- `software tools`
+- 支持单个应用
+- `Swift` 和 `Xcode` 版本
+- `user input` 和 `display`
+- `iPhone’s Music` 应用
+- `isSourceTypeAvailable()` 方法

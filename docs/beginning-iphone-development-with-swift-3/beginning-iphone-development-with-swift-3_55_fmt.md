@@ -1,0 +1,3 @@
+# L
+
+`LanguageListController`、`Ley-value coding`、`Localization` 架构、`locationManager(_:didFailWithError:)` 方法、`locationManager(_:didUpdateLocations:)` 方法、`Location manager`、`CLLocationManagerDelegate` 协议、`delegate` 和 `desired accuracy` 描述、`distance filter`、`error notifications`、`latitude` 和 `longitude` 参数、`permissions` 服务、`locationManager.startUpdatingLocation()` 方法、`Low Level Virtual Machine (LLVM)`。
