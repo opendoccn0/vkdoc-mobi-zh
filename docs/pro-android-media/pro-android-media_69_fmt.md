@@ -1,0 +1,74 @@
+# 索引
+
+- `BitmapFactory.Options`类，6–7
+- 音频捕获，151–177
+- `BitmapFactory.Options.inJustDecodeBound`
+- `AudioRecord`类用于，167–170
+- `s`变量，7
+- 示例，172
+- `BitmapFactory.Options.inSampleSize`
+- 和`AudioTrack`类
+- `变量`，7
+- 示例，172
+- `BitmapFactory.Options.outHeight`变量，7
+- 使用播放，170–171
+- `BitmapFactory.Options.outWidth`变量，7
+- 将音频插入`MediaStore`，167
+- 音频和视频比特率，238
+- `MediaRecorder`类用于，154–166
+- `BlipResponseXMLHandler`类，284, 287
+- 示例，157–161
+- 上传视频到`Blip.TV`，280
+- `setAudioEncoder`方法，156
+- `BlipTVFilePoster`类，283
+- `setAudioSource`方法，155
+- `BlipXMLParserListener`接口，283, 285–288
+- `setOutputFile`方法，156
+- `setOutputFormat`方法，155
+- 亮度，使用`ColorMatrix`类更改，67–69
+- 状态，156
+- 使用意图，151–154
+- `BufferedReader`类，279
+- 音频采样率，238–239
+- `AudioFormat`类，168, 170
+- `AudioManager`类，170
+- `AudioProcessing`活动，192–193
+
+## C
+
+- `AudioRecord`类，151, 167–170, 172, 177, 179–180, 188
+- 回调方法，用于`Camera`类，34–35
+- `CAMCORDER`常量，155, 235
+- `AudioSource`类，155
+- `CamcorderProfile.get`方法，241
+- `AudioSynthesisTask`类，180
+- `CamcorderProfile.QUALITY_HIGH`常量，241
+- 索引 293
+- `CamcorderProfile.QUALITY_LOW`常量，241
+- `captureVideoButton`按钮，230–231, 233
+- 音频通道，239
+- `Camera`应用程序，使用拍摄图像，1–9
+- `characters`方法，277, 288
+- 显示大图像从，6–9
+- `choosePicture`按钮，49, 102
+- 返回数据从，3–5
+- `ChopinScript.ttf`文件，91
+- 和尺寸限制，5
+- `Camera`类，23–45
+- 圆形，使用`Canvas`类，86
+- 示例使用，35–38
+- `Color`类，82
+- 扩展，38–45
+- `Color.argb`方法，82
+- 延时摄影应用，43–45
+- `Color.BLACK`常量，82
+- 定时相机应用，38–42
+- `Color.BLUE`常量，82
+- 实现，25–35
+- `ColorMatrix`类，65–69
+- 回调方法用于，34–35
+- 使用更改亮度，67–69
+- 捕获和保存图像，32–33
+- 使用更改对比度，67–69
+- 参数用于，27–30
+- 使用更改饱和度，69
