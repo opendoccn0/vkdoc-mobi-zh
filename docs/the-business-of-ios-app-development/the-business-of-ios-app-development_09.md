@@ -183,8 +183,6 @@ return YES;
 图 5-3. 在 Interface Builder 中为 iPhone 用户界面设置导航控制器。在这个通用应用示例中，也需要为 iPad 用户界面执行相同的步骤
 
 
-
-```markdown
 您希望应用包含一个“推荐给朋友”按钮，该按钮会显示一个带有邮件、Twitter 和 Facebook 等不同选项的 `UIActionSheet`。为什么要使用 `UIActionSheet`？它允许您通过一个按钮添加“推荐给朋友”功能，从而避免对现有界面设计造成干扰。同时，它将所有支持的社交网络服务整合到一个列表中，方便按需添加或移除选项。想要支持其他社交平台？只需在 `UIActionSheet` 中增加一个按钮，而无需改动应用的主要 UI 设计。
 
 打开 `RootViewController.h` 头文件，将代码修改如下：
