@@ -1,0 +1,16 @@
+
+# [.NET 开发者的iPhone和iPad迁移指南](README.md)
+
+- [面向 .NET 开发者的 iPhone 和 iPad 迁移指南](migrating-to-iphone-and-ipad-for-net-developers_01.md)
+- [目录](migrating-to-iphone-and-ipad-for-net-developers_02.md)
+- [目录](migrating-to-iphone-and-ipad-for-net-developers_03.md)
+- [关于作者](migrating-to-iphone-and-ipad-for-net-developers_04.md)
+- [关于技术审校](migrating-to-iphone-and-ipad-for-net-developers_05.md)
+- [引言](migrating-to-iphone-and-ipad-for-net-developers_06.md)
+- [第 1 章](migrating-to-iphone-and-ipad-for-net-developers_07.md)
+- [开始行动：创建你的首个应用程序](migrating-to-iphone-and-ipad-for-net-developers_08.md)
+- [提升技能：用动态用户界面增强你的应用](migrating-to-iphone-and-ipad-for-net-developers_09.md)
+- [第 7 章：获取数据：存储和检索数据以及配置您的应用程序](migrating-to-iphone-and-ipad-for-net-developers_10.md)
+- [第 9 章](migrating-to-iphone-and-ipad-for-net-developers_11.md)
+- [发布：测试、部署和分发你的应用程序](migrating-to-iphone-and-ipad-for-net-developers_12.md)
+- [附录](migrating-to-iphone-and-ipad-for-net-developers_13.md)
