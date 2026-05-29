@@ -1,0 +1,15 @@
+# 第 16 章：Kobold2D 简介
+- 使用 Kobold2D 的优势
+- Kobold2D 开箱即用
+- Kobold2D 完全免费
+- Kobold2D 易于升级
+- Kobold2D 包含流行库
+- Kobold2D 高度关注双平台
+- Kobold2D 工作区
+- Hello Kobold2D 模板项目
+- Hello World 项目文件
+- Kobold2D 如何启动应用
+- Hello Kobold2D 场景与层
+- 使用 `iSimulate` 运行 Hello World
+- 基于 `KKInput` 的 Mac 版 DoodleDrop
+- 总结
