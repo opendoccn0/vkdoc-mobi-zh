@@ -1,2 +1,0 @@
-# LiveWallpapersPicker 活动
-

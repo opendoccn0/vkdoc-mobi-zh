@@ -1,3 +1,0 @@
-
-![cover](img/Cover.jpg)
-

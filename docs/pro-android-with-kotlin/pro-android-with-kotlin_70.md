@@ -1,2 +1,0 @@
-# WebViewStub 活动
-

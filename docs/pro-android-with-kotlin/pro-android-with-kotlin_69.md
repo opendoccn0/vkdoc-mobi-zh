@@ -1,2 +1,0 @@
-# WallpaperPickerGooglePrebuilt 活动
-

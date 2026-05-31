@@ -1,8 +1,0 @@
-# 关于作者
-
-![image](img/martin_trautschold.jpg)**马丁·特劳特肖尔德**（Martin Trautschold）是 Made Simple Learning 的创始人兼首席执行官，该公司是 Apple iPad、iPhone、iPod touch 和 BlackBerry 图书及视频教程的领先供应商。自 2001 年起，他便在移动设备培训与软件业务领域成功创业。他的最新企业 1 800 Notify 为医生提供自动化的预约提醒服务，广受好评。通过 Made Simple Learning，他利用简短精炼的视频教程，帮助了成千上万的 iPhone、iPad 和 BlackBerry 智能手机用户。马丁现已合著了十八本“Made Simple”系列指南图书。在此之前，马丁在美国和日本从事了 15 年的技术与商业咨询工作。他拥有普林斯顿大学的工程学学位，以及西北大学凯洛格商学院的 MBA 学位。马丁与妻子朱莉娅育有三个女儿：苏菲、奥莉维亚和塞西。他喜欢在哈利法克斯划船协会划船和骑自行车。可通过邮箱[`martin@madesimplelearning.com`](http://martin@madesimplelearning.com)联系马丁。
-
-![image](img/rene_ritchie.jpg)**雷内·里奇**（Rene Ritchie）是 TiPb.com 的主编，该网站是全球规模最大、最具影响力的 iPhone、iPod touch 和 iPad 网站之一。作为 Mobile Nations 网络的一部分，TiPb 提供每日新闻、操作指南以及应用和配件评测，帮助你充分利用你的 iOS 设备。雷内还共同主持了多个 Mobile Nations 节目，包括 iPhone Live、iPad Live、专注于移动设计与开发的 Iterate、帮助中心你的内心极客的 ZENandTECH，以及帮助你保持健康活力的 Superfunctional。在此之前，雷内从事产品营销、设计和网页开发工作。可在 Twitter 上通过 `@reneritchie` 或发送邮件至[`rene@mobilenations.com`](http://rene@mobilenations.com)联系他。
-
-![image](img/gary_mazo.jpg)**加里·马佐**（Gary Mazo）是 Made Simple Learning 的副总裁。他还是一名作家、大学教授、数码产品爱好者，同时也是一名受任命的拉比。加里于 2007 年加入 Made Simple Learning，并合著了“Made Simple”系列最近十三本书。加里与来自 CrackBerry.com 的马丁和凯文·米查卢克（Kevin Michaluk）共同撰写了《CrackBerry: True Tales of BlackBerry Use and Abuse》一书，该书讲述了 BlackBerry 成瘾现象以及如何控制对 BlackBerry 的使用。该书的第二版将于今年秋季由 Apress 出版。加里还在菲尼克斯大学教授写作、哲学、技术写作等课程。他是 CrackBerry.com 的定期撰稿人，撰写产品评测并贡献编辑内容。他拥有布兰迪斯大学的人类学学士学位。加里在俄亥俄州辛辛那提的希伯来联合学院-犹太宗教研究所获得了希伯来文学硕士学位（M.A.H.L），并被任命为拉比。他曾服务于俄亥俄州代顿市、新泽西州樱桃山市和马萨诸塞州科德角的会众。加里与格洛丽亚·施瓦茨·马佐结婚，育有六个孩子。可通过邮箱[`gary@madesimplelearning.com`](http://gary@madesimplelearning.com)联系加里。
-

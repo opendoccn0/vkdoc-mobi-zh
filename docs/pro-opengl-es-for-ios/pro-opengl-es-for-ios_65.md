@@ -1,2 +1,0 @@
-# timeSinceLastUpdate，23, 25
-

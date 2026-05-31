@@ -1,3 +1,0 @@
-
-![](img/my_cover_image)
-

@@ -1,2 +1,0 @@
-# 绘制 ColorView
-

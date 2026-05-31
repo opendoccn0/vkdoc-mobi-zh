@@ -1,2 +1,0 @@
-# 第 10 章：通过 Apple App Store 变现
-
